@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102d46">
+<meta name="description" content="هيا ندرس: منصة تعليمية مجانية للطلاب في السودان. كتب ومناهج، شروحات ممتعة، تدريبات وألعاب تعليمية.">
+<title>هيا ندرس | تعلّم، جرّب، تقدّم</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-logo">هـ</span><span><b>هيا ندرس</b><small>HAYA NDRUS</small></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+  <nav id="nav">
+    <a href="#curriculum">المناهج</a><a href="#methods">كيف تتعلّم؟</a><a href="#game">العب وتعلّم</a><a href="#rewards">إنجازاتي</a>
+  </nav>
+  <a class="top-cta" href="#curriculum">ابدأ الآن ←</a>
+</header>
+
+<main id="home">
+<section class="hero wrap">
+  <div class="hero-copy">
+    <span class="eyebrow"><i></i> منصتك التعليمية المجانية</span>
+    <h1>افهم أكثر.<br><em>تدرّب بذكاء.</em><br>وتقدّم كل يوم.</h1>
+    <p>منهجك السوداني، شروحات واضحة، تدريبات قصيرة وألعاب تعليمية — في مكان واحد، وبخطوات تناسبك.</p>
+    <div class="hero-buttons"><a class="btn primary" href="#curriculum">اكتشف المناهج <span>←</span></a><a class="btn secondary" href="#game">جرّب لعبة المعرفة</a></div>
+    <div class="promise">✓ تعلّم مجاني &nbsp; ✓ مناسب للهاتف &nbsp; ✓ تقدّم على راحتك</div>
+  </div>
+  <div class="hero-visual">
+    <div class="orbit"></div><div class="floating f1">✦ فكرة جديدة</div><div class="floating f2">✓ أحسنت!</div>
+    <div class="book-stack"><div class="book b1">اكتشف</div><div class="book b2">تعلّم</div><div class="book b3">أنجز</div></div>
+    <div class="visual-caption"><b>كل خطوة صغيرة تصنع فرقاً</b><small>ابدأ بدرس واحد اليوم</small></div>
+  </div>
+</section>
+
+<section class="trust-strip wrap">
+  <div><strong>📚</strong><span><b>محتوى منظّم</b><small>حسب المرحلة والصف</small></span></div>
+  <div><strong>🧠</strong><span><b>طرق تعلّم فعّالة</b><small>فهم وتطبيق واسترجاع</small></span></div>
+  <div><strong>🏅</strong><span><b>تحفيز بلا ضغط</b><small>نقاط وشارات للتقدم</small></span></div>
+</section>
+
+<section class="section wrap" id="curriculum">
+  <div class="section-head"><div><span class="kicker">المناهج السودانية</span><h2>اختر مرحلتك وصفّك</h2><p>ابدأ من صفّك للوصول إلى المواد والمصادر التعليمية.</p></div><span class="tag">فهرس أولي قابل للتحديث</span></div>
+  <div class="stage-tabs" role="group" aria-label="المرحلة الدراسية">
+    <button class="stage-tab active" data-stage="primary">الابتدائية</button>
+    <button class="stage-tab" data-stage="middle">المتوسطة</button>
+    <button class="stage-tab" data-stage="secondary">الثانوية</button>
+  </div>
+  <div class="curriculum-panel">
+    <div class="grade-picker"><label for="gradeSelect">اختر الصف</label><select id="gradeSelect"></select></div>
+    <div class="subjects-area"><div class="subjects-title"><b id="gradeTitle">مواد الصف</b><small id="gradeNote">قائمة استرشادية — راجع نشرة العام الدراسي.</small></div><div id="subjectList" class="subject-list"></div></div>
+  </div>
+  <div class="source-notice"><span>ⓘ</span><p><b>تنبيه حول اعتماد الكتب:</b> تختلف المقررات والطبعات بحسب العام الدراسي والصف. نستخدم جواز التعلّم السوداني كمصدر رقمي مرجعي، ونراجع أي قائمة خارجية قبل وصفها بأنها مقررة أو معتمدة.</p></div>
+  <div class="source-actions">
+    <a class="source-link official" href="https://sudan.learningpassport.org/" target="_blank" rel="noopener">افتح جواز التعلّم السوداني ↗</a>
+    <a class="source-link" href="https://wraq2.com/p/sudan-curriculum.html" target="_blank" rel="noopener">فهرس كتب خارجي للمقارنة ↗</a>
+    <a class="source-link" href="https://afedne.com/category/education/sudan" target="_blank" rel="noopener">مكتبة أفدني ↗</a>
+  </div>
+</section>
+
+<section class="methods-section" id="methods">
+  <div class="wrap section">
+    <div class="section-head"><div><span class="kicker">تعلّم بطريقة أذكى</span><h2>كيف ندرس في هيا ندرس؟</h2><p>نحوّل الدرس إلى خطوات قصيرة: افهم، جرّب، استرجع، ثم راجع.</p></div></div>
+    <div class="method-grid">
+      <article class="method-card"><div class="method-icon blue">01</div><h3>افهم الفكرة أولاً</h3><p>شرح بسيط بلغة واضحة، مع تعريفات ورسوم وأمثلة من الحياة.</p><span>شرح بصري + أمثلة محلولة</span></article>
+      <article class="method-card"><div class="method-icon green">02</div><h3>شاهد مثالاً محلولاً</h3><p>نتابع الحل خطوة بخطوة، ونوضح لماذا اخترنا كل خطوة.</p><span>مثال مشروح + خطوات</span></article>
+      <article class="method-card"><div class="method-icon gold">03</div><h3>اختبر ذاكرتك</h3><p>أغلق الملخص وحاول الإجابة من ذاكرتك قبل كشف الحل.</p><span>استرجاع نشط + أسئلة قصيرة</span></article>
+      <article class="method-card"><div class="method-icon purple">04</div><h3>راجع على فترات</h3><p>ارجع إلى الدرس بعد يوم، ثم عدة أيام، ثم أسبوع لتثبيت التعلم.</p><span>تكرار متباعد + بطاقات</span></article>
+      <article class="method-card"><div class="method-icon coral">05</div><h3>ارسم واربط</h3><p>استخدم خريطة ذهنية أو جدول مقارنة لربط الأفكار ببعضها.</p><span>خرائط ذهنية + تلخيص</span></article>
+      <article class="method-card"><div class="method-icon teal">06</div><h3>علّم شخصاً آخر</h3><p>اشرح الفكرة بكلماتك؛ إذا استطعت تبسيطها فقد فهمتها جيداً.</p><span>الشرح الذاتي + تعليم الأقران</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="game-section" id="game">
+  <div class="wrap game-layout">
+    <div class="game-intro"><span class="kicker">استراحة مفيدة</span><h2>لعبة<br><em>تحدّي المعرفة</em></h2><p>أجب عن خمسة أسئلة قصيرة من مواد مختلفة. كل إجابة صحيحة تمنحك نقاطاً، وبعدها سترى نتيجتك وشارتك.</p><div class="game-facts"><span>🎯 5 أسئلة</span><span>⭐ 10 نقاط لكل إجابة صحيحة</span></div></div>
+    <div class="quiz-box">
+      <div class="quiz-header"><b>جولة المعرفة</b><span id="questionCount">السؤال 1 من 5</span></div>
+      <div class="progress-track"><span id="quizProgress"></span></div>
+      <div id="quizContent">
+        <span class="question-subject" id="questionSubject">رياضيات</span>
+        <h3 id="questionText">ما ناتج 9 × 7؟</h3>
+        <div class="answers" id="answers"></div>
+        <p class="feedback" id="feedback" aria-live="polite">اختر إجابة واحدة.</p>
+        <button class="next-btn" id="nextBtn" disabled>السؤال التالي ←</button>
+      </div>
+      <div class="quiz-result" id="quizResult" hidden>
+        <div class="result-medal" id="resultMedal">🏅</div><h3 id="resultTitle">أحسنت!</h3><p id="resultText"></p>
+        <button class="btn primary" id="playAgain">العب مرة أخرى ↻</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap rewards-section" id="rewards">
+  <div class="section-head"><div><span class="kicker">كل إنجاز يستحق التقدير</span><h2>رصيدك من التعلّم</h2><p>النقاط والشارات لتشجيع الاستمرار، وليست مقياساً لقيمتك أو ذكائك.</p></div></div>
+  <div class="reward-dashboard">
+    <div class="points-card"><span>⭐ مجموع نقاطك</span><b id="totalPoints">0</b><small>تُحفظ على هذا الجهاز فقط</small></div>
+    <div class="badges-card"><b>الشارات التي حصلت عليها</b><div id="badgeList" class="badge-list"><span class="empty-badge">ابدأ أول تحدٍّ لتحصل على شارتك الأولى.</span></div></div>
+  </div>
+  <div class="encouragement" id="encouragement">🌱 ابدأ بخطوة صغيرة. درس واحد اليوم أفضل من انتظار الوقت المثالي.</div>
+</section>
+
+<section class="closing wrap">
+  <div><span class="kicker">رحلتك تبدأ الآن</span><h2>لا تحتاج أن تعرف كل شيء اليوم.<br>فقط ابدأ وتقدّم.</h2></div>
+  <a class="btn primary" href="#curriculum">اختر صفّك ←</a>
+</section>
+</main>
+
+<footer class="footer"><a class="brand" href="#home"><span class="brand-logo">هـ</span><span><b>هيا ندرس</b><small>HAYA NDRUS</small></span></a><p>منصة تعليمية مجانية — السودان أولاً، والعالم العربي لاحقاً.</p><small>© <span id="year"></span> هيا ندرس</small></footer>
+<script src="script.js"></script>
+</body>
+</html>
